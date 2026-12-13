@@ -1,0 +1,310 @@
+{
+  "keyA": {
+    "raw": [
+      1,
+      304,
+      1
+    ],
+    "pressed": [
+      304
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyB": {
+    "raw": [
+      1,
+      305,
+      1
+    ],
+    "pressed": [
+      305
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyDOWN": {
+    "raw": [
+      3,
+      17,
+      1
+    ],
+    "pressed": [
+      545
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyL1": {
+    "raw": [
+      1,
+      308,
+      1
+    ],
+    "pressed": [
+      310
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyL2": {
+    "raw": [
+      1,
+      314,
+      1
+    ],
+    "pressed": [
+      312
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyL3": {
+    "raw": [
+      1,
+      313,
+      1
+    ],
+    "pressed": [],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyLeft": {
+    "raw": [
+      3,
+      16,
+      -1
+    ],
+    "pressed": [
+      546
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyMenu": {
+    "raw": [
+      1,
+      312,
+      1
+    ],
+    "pressed": [
+      314
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyR1": {
+    "raw": [
+      1,
+      309,
+      1
+    ],
+    "pressed": [
+      311
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyR2": {
+    "raw": [
+      1,
+      315,
+      1
+    ],
+    "pressed": [
+      313
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyR3": {
+    "raw": [
+      1,
+      316,
+      1
+    ],
+    "pressed": [],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyRight": {
+    "raw": [
+      3,
+      16,
+      1
+    ],
+    "pressed": [
+      547
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keySEl": {
+    "raw": [
+      1,
+      310,
+      1
+    ],
+    "pressed": [
+      316
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyStart": {
+    "raw": [
+      1,
+      311,
+      1
+    ],
+    "pressed": [
+      315
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyUP": {
+    "raw": [
+      3,
+      17,
+      -1
+    ],
+    "pressed": [
+      544
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyX": {
+    "raw": [
+      1,
+      306,
+      1
+    ],
+    "pressed": [
+      308
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "keyY": {
+    "raw": [
+      1,
+      307,
+      1
+    ],
+    "pressed": [
+      307
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "stick-left": {
+    "raw": [
+      3,
+      2,
+      -3600
+    ],
+    "pressed": [],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "stick-right": {
+    "raw": [
+      3,
+      2,
+      3600
+    ],
+    "pressed": [],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "stick-up": {
+    "raw": [
+      3,
+      3,
+      -3600
+    ],
+    "pressed": [],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "stick-down": {
+    "raw": [
+      3,
+      3,
+      3600
+    ],
+    "pressed": [],
+    "axes": [
+      0,
+      0
+    ],
+    "released": []
+  },
+  "volume": [
+    31,
+    31,
+    31
+  ]
+}

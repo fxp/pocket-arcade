@@ -1,0 +1,52 @@
+[
+  {"id": "sunwire-sprint", "title": "逐日飞线", "englishTitle": "Sunwire Sprint", "genre": "换轨竞速", "summary": "在高架飞线间切换轨道，对准亮起的闸口，穿过三段越来越快的赛道。", "instructions": "A 或 Start 出发，上下方向键换轨。驶过绿色缺口，错过三个闸口就要重试。每段完成后按 A 进入下一段。", "system": "GBA", "filename": "SunwireSprint.gba", "edition": "1.0", "feature": "3 段飞线赛道"},
+  {"id": "moonbell-circuit", "title": "月铃回路", "englishTitle": "Moonbell Circuit", "genre": "调音解谜", "summary": "六座钟楼的音色走了调。每敲一只铃，它和右邻都会升一音，在敲击次数耗尽前把四只铃调准。", "instructions": "按 Start 进入，左右键选铃，A 敲击，B 重置。第四只铃的右邻是第一只。对齐金色目标后按 A 或 Start 进入下一座钟楼。", "system": "PCE", "filename": "MoonbellCircuit.pce", "edition": "1.0", "feature": "6 座钟楼"},
+  {"id": "prism-crossing", "title": "棱光渡口", "englishTitle": "Prism Crossing", "genre": "冰面滑行解谜", "summary": "驾着晶梭穿过冰道，借冰块刹停，抵达六座金色信标。", "instructions": "按 A 或 Start 进入。方向键让晶梭一路滑到冰块或边缘，必须恰好停在金色信标上。B 重置本关，过关或步数耗尽后按 A 继续。", "system": "SFC", "filename": "PrismCrossing.sfc", "edition": "1.0", "feature": "原生 512 × 224"},
+  {"id": "reef-runner", "title": "珊瑚潜航", "englishTitle": "Reef Runner", "genre": "路线解谜", "summary": "用有限的氧气穿过三片珊瑚礁，收齐珍珠，驶回浮标。", "instructions": "按 A、B 或 Start 下潜。方向键移动，每走一格消耗一格氧气。收齐三颗珍珠后回到信标，按 A 进入下一个潜区。Start 可重新挑战当前潜区。", "system": "MD", "filename": "ReefRunner.md", "edition": "1.0", "feature": "原生 320 × 224"},
+  {
+    "id":"harbor-breaker","title":"潮港打砖块","englishTitle":"Harbor Breaker","genre":"街机打砖块","summary":"操纵跳板把浮球弹向层叠货砖，清出三个港区的航道。",
+    "instructions":"A 或 Start 开始。左右移动跳板，A 发球，Start 暂停。三条命用尽或清空全部港区时结算。三个港区每块分别值 10、20、30 分，最高 1240 分。",
+    "system":"FC","filename":"HarborBreaker.nes","edition":"1.0","feature":"3 个港区 · 彩色 FC"
+  },
+  {
+    "id":"orchard-coil","title":"果园盘蛇","englishTitle":"Orchard Coil","genre":"街机贪吃蛇","summary":"钻过果园，吃果实、长身体，在树篱与自己的长尾之间留一条退路。",
+    "instructions":"A 开始，方向键转向，Start 暂停。每枚果实 10 分，撞墙、碰到自身或吃满果园时结算，A 可重新挑战。",
+    "system":"GB","filename":"OrchardCoil.gb","edition":"1.0","feature":"18 × 12 果园"
+  },
+  {
+    "id": "mist-atlas", "title": "雾潮图鉴", "englishTitle": "Mist Atlas",
+    "genre": "寻兽剧情 RPG", "summary": "一张被刮去终点的旧船票，指向十二年前失踪的白鹭号。沿八处海岸追寻潮痕，与十六种潮兽结伴，决定这条航路该为谁点灯。",
+    "instructions": "方向键在地图上行走，B 开关追踪，靠近潮痕、足迹或灯台按 A 调查。遇到潮兽时，在游标经过亮区时按 A 与它共鸣。剧情中 A 翻页，B 回看。每章都可作出选择，八次决定通往三种尾声。地图上按 Start 查看潮兽图鉴，Select 阅读指引。进度自动记录，退出时请用掌机 Menu 返回游戏库以保存，再次打开按 A 继续。",
+    "system": "GB", "filename": "MistAtlas.gb", "edition": "1.0", "feature": "8 章中文冒险 · 16 种潮兽"
+  },
+  {
+    "id": "dock-shift", "title": "码头班次", "englishTitle": "Dock Shift",
+    "genre": "推箱解谜", "summary": "码头开工了。推开木箱，给每个货位找到刚刚好的落点。",
+    "instructions": "用方向键移动，每次推一只木箱。把所有箱子推上标记就能通关。B 键重置当前关，A 键进入下一关。",
+    "system": "GB", "filename": "DockShift.gb", "edition": "1.0", "feature": "5 个手工关卡"
+  },
+  {
+    "id": "starline-courier", "title": "星轨信使", "englishTitle": "Starline Courier",
+    "genre": "街机飞行", "summary": "沿三条航道穿过碎石带，在护盾耗尽前收集十二枚信标。",
+    "instructions": "用左右方向键切换航道，收集 12 枚信标并避开碎石。A 或 Start 开始或重新挑战。",
+    "system": "GB", "filename": "StarlineCourier.gb", "edition": "1.0", "feature": "3 条飞行航道"
+  },
+  {
+    "id": "lantern-grove", "title": "灯火林间", "englishTitle": "Lantern Grove",
+    "genre": "点灯解谜", "summary": "园子里的灯笼要一起亮起。每翻动一盏，上下左右的邻灯也会跟着变换。",
+    "instructions": "方向键移动方框，A 切换选中的灯和相邻灯。B 可撤销刚才的一步，Start 重置本关。点亮全部 25 盏后按 A 进入下一座园子。",
+    "system": "GB", "filename": "LanternGrove.gb", "edition": "1.0", "feature": "6 座灯园"
+  },
+  {
+    "id": "echo-buoys", "title": "回声浮标", "englishTitle": "Echo Buoys",
+    "genre": "声音记忆", "summary": "四座浮标各有自己的音高。看它们依次闪亮，再用十字键回传整段信号。",
+    "instructions": "按 A 启航，等 YOUR TURN 出现后，用方向键重复刚才的顺序。每轮增加一个信号，共八轮。B 可从头重听本轮，失误后按 A 再来。",
+    "system": "GB", "filename": "EchoBuoys.gb", "edition": "1.0", "feature": "8 轮回声"
+  },
+  {
+    "id": "tide-tempo", "title": "潮汐节拍器", "englishTitle": "Tide Tempo",
+    "genre": "音乐工具", "summary": "给练琴或节奏练习定个速度。摆针随拍摆动，小节首拍有单独的高音提示。",
+    "instructions": "A 或 Start 开始和暂停。上下键调节每分钟 30 到 240 拍，长按可连续调速。左右键选择每小节 2 到 6 拍，B 切换声音，静音时仍显示拍点。",
+    "system": "GB", "filename": "TideTempo.gb", "edition": "1.0", "feature": "30–240 BPM"
+  }
+]

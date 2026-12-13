@@ -1,0 +1,57 @@
+{
+  "artifact": "RG40XXV original TF1 boot partition backup, Android boot image",
+  "kernel_sha256": "8eebdca73a5282dcc6bdcdead8197d2cc8cf17baec02ecdb772f5064cd68f009",
+  "kernel_bytes": 17686536,
+  "kernel_build": "Linux version 4.9.170 (flower@flower-B85M-D2V) (gcc version 5.3.1 20160412 (Linaro GCC 5.3-2016.05) ) #16 SMP PREEMPT Thu May 21 15:39:36 CST 2026",
+  "runtime_check": "Version/build and live kernel symbol map match. Software inspection only.",
+  "code_path": {
+    "board_probe": "gpio_keys_polled_probe",
+    "input_node": "ANBERNIC-keys",
+    "properties": [
+      "gpios",
+      "linux,code"
+    ],
+    "entry_bytes": 56,
+    "prop_read": "gpio_keys_polled_probe+0x4cc",
+    "handler_pointer": "gpio_keys_polled_probe+0x59c..0x5a0",
+    "raw_event": "gpio_keys_polled_poll+0x1ec..0x214 reads per-node code and passes it unchanged to input_event(EV_KEY)",
+    "menu_extra": "When raw key 312 is held alone briefly and released, driver synthesizes EV_KEY code 354 on press at poll+0x340 and release at +0x380. Map raw 312 only.",
+    "stick": "Sets up four ABS axes. The poll loop starts at index 2 and stops before 4. probe index 2 -> EV_ABS code 3; index 3 -> EV_ABS code 2. Physical polarity was not exercised."
+  },
+  "factory_gpio": {
+    "A": [
+      "PA0",
+      304
+    ],
+    "B": [
+      "PA1",
+      305
+    ],
+    "X": [
+      "PA3",
+      306
+    ],
+    "Y": [
+      "PA2",
+      307
+    ],
+    "Select": [
+      "PA5",
+      310
+    ],
+    "Menu": [
+      "PE3",
+      312
+    ],
+    "left_click_node": [
+      "PE8",
+      313
+    ],
+    "right_click_node": [
+      "PE9",
+      316
+    ]
+  },
+  "stick_click_limit": "Both click inputs on the generic factory board tree are polled alike. Driver alone does not establish which trace the only physical V-model thumb switch closes.",
+  "scope": "Read-only; no physical buttons pressed, no events injected by this check."
+}

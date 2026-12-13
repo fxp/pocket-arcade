@@ -1,0 +1,32 @@
+#!/bin/bash
+# Factory dmenu_ln selects this file after the normal kernel, display and TF1 mounts.
+set -u
+assets=/mnt/mmc/PCHK/DockRescue
+work=/run/pocket-dock
+fallback=/mnt/vendor/bin/dmenu.bin
+if ! mkdir "$work" 2>/dev/null; then exec "$fallback"; fi
+umask 077
+boot_id=$(cat /proc/sys/kernel/random/boot_id)
+logdir="$assets/logs/$boot_id"
+if ! mkdir -p "$logdir"; then exec "$fallback"; fi
+exec >>"$logdir/launch.log" 2>&1
+date
+uname -a
+cat /proc/cmdline
+dmesg >"$logdir/kernel.log"
+cat /proc/mounts >"$logdir/mounts.log"
+(cd "$assets" && sha256sum -c SHA256SUMS) || exec "$fallback"
+if [ ! -e /tmp/rg-stock-perf/ready ]; then
+    sh "$assets/link.sh" </dev/null &
+fi
+python3 "$assets/pad.py" </dev/null >"$logdir/gamepad.log" 2>&1 &
+cp "$assets/DockShift.gb" "$work/DockShift.gb" || exec "$fallback"
+cp "$assets/dock-panel" "$work/dock-panel" || exec "$fallback"
+chmod 0755 "$work/dock-panel"
+"$work/dock-panel" "$work/DockShift.gb" "$logdir"
+echo "DockShift player returned $?"
+if [ -f /tmp/rg-stock-perf/launch.log ]; then cp /tmp/rg-stock-perf/launch.log "$logdir/usb.log"; fi
+# Return to the released Pocket Arcade player after the test game exits.
+# Restrict mounts to a private namespace so the vendor menu can take over on failure.
+unshare --mount --propagation private /bin/bash "$assets/gallery.sh" "$assets" "$work"
+exec "$fallback"

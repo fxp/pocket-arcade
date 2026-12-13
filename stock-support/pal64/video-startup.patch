@@ -1,0 +1,70 @@
+--- a/libretro/sdl-libretro/video.c
++++ b/libretro/sdl-libretro/video.c
+@@ -19,6 +19,7 @@
+ //
+ 
+ #include <SDL_libretro.h>
++#include <pthread.h>
+ #include "../../3rd/SDL/src/video/SDL_pixels_c.h"
+ #include "../../3rd/SDL/src/video/dummy/SDL_nullvideo.h"
+ #include "../../3rd/SDL/src/video/dummy/SDL_nullevents_c.h"
+@@ -28,6 +29,7 @@
+ #define DUMMYVID_DRIVER_NAME "dummy"
+ 
+ static SDL_Surface *_surface = NULL;
++static pthread_mutex_t surface_lock = PTHREAD_MUTEX_INITIALIZER;
+ 
+ /* Initialization/Query functions */
+ static int DUMMY_VideoInit(_THIS, SDL_PixelFormat *vformat);
+@@ -164,17 +166,20 @@
+     current->pitch = current->w * (bpp / 8);
+     current->pixels = this->hidden->buffer;
+ 
++    pthread_mutex_lock(&surface_lock);
+     if (_surface == NULL) {
+         _surface = SDL_CreateRGBSurface(SDL_SWSURFACE, width, height, 16,
+                                         0xf800, 0x07e0, 0x001f, 0x0000);
+         if (_surface == NULL) {
+             SDL_free(this->hidden->buffer);
+             this->hidden->buffer = NULL;
++            pthread_mutex_unlock(&surface_lock);
+             SDL_SetError("Couldn't create video surface");
+             return NULL;
+         }
+     }
+ 
++    pthread_mutex_unlock(&surface_lock);
+     /* We're done */
+     return current;
+ }
+@@ -203,7 +208,9 @@
+ static void DUMMY_UpdateRects(_THIS, int numrects, SDL_Rect *rects)
+ {
+     SDL_Surface *screen = SDL_GetVideoSurface();
+-    SDL_BlitSurface(screen, NULL, _surface, NULL);
++    pthread_mutex_lock(&surface_lock);
++    if (_surface) SDL_BlitSurface(screen, NULL, _surface, NULL);
++    pthread_mutex_unlock(&surface_lock);
+ }
+ 
+ int DUMMY_SetColors(_THIS, int firstcolor, int ncolors, SDL_Color *colors)
+@@ -222,13 +229,17 @@
+         this->screen->pixels = NULL;
+     }
+ 
++    pthread_mutex_lock(&surface_lock);
+     if (_surface) {
+         SDL_FreeSurface(_surface);
+         _surface = NULL;
+     }
++    pthread_mutex_unlock(&surface_lock);
+ }
+ 
+ void SDL_libretro_RefreshVideo(retro_video_refresh_t video_cb)
+ {
+-	video_cb(_surface->pixels, _surface->w, _surface->h, _surface->pitch);
+-}
++    pthread_mutex_lock(&surface_lock);
++    if (_surface) video_cb(_surface->pixels, _surface->w, _surface->h, _surface->pitch);
++    pthread_mutex_unlock(&surface_lock);
++}

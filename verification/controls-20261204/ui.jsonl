@@ -1,0 +1,43 @@
+{"name": "library-A", "sha256": "08cc0444ba05e07cc6a8ed70373a613883ec6bf9f5dcf6a6d6fc333d0f7911d8"}
+{"passed": "A opened the local library"}
+{"passed": "B returned to the same home selection"}
+{"passed": "A opened the same library again"}
+{"passed": "R1 changed pages"}
+{"name": "library-R1", "sha256": "8cc3ac776a5ffc9c967b9b75428f2dd11eda99619ff793152cf2407f45957c36"}
+{"passed": "L1 returned to the first page"}
+{"passed": "dock-shift launched"}
+{"dock_step": "Start", "hud": ["1", "000", "", "AD MOVE  B"]}
+{"dock_step": "R", "hud": ["1", "001", "", "AD MOVE  B"]}
+{"dock_step": "B", "hud": ["1", "000", "", "AD MOVE  B"]}
+{"passed": "dock-shift Select stayed in game"}
+{"name": "dock-shift-in-game", "sha256": "daf835e8120ed33076f2da2098a4dde1ef03c22e001824c4a8bc12e26d63eff8"}
+{"passed": "dock-shift Menu returned to original tile"}
+{"passed": "harbor-breaker launched"}
+{"passed": "harbor-breaker Select stayed in game"}
+{"name": "harbor-breaker-in-game", "sha256": "09015bb098d4ef6766dda7a3da3b99620fcb746a6eaceb4255ff5f28870518f1"}
+{"passed": "harbor-breaker Menu returned to original tile"}
+{"passed": "moonbell-circuit launched"}
+{"name": "pce-title", "sha256": "76f94f6db16fc6b8bcb6105ffe96895926ff777020b1f398f4c5793b307aa2a1"}
+{"name": "pce-1-Start", "sha256": "76f94f6db16fc6b8bcb6105ffe96895926ff777020b1f398f4c5793b307aa2a1"}
+{"name": "pce-2-A", "sha256": "e6abacabcce4ce893296e6d17a2c9f49683907e52589fff9a35fc2bb6b5bc9cd"}
+{"name": "pce-3-B", "sha256": "76f94f6db16fc6b8bcb6105ffe96895926ff777020b1f398f4c5793b307aa2a1"}
+{"name": "pce-4-A", "sha256": "e6abacabcce4ce893296e6d17a2c9f49683907e52589fff9a35fc2bb6b5bc9cd"}
+{"name": "pce-5-R", "sha256": "81fdc1e310da7774ef7f1e5608df24c9a2e9b84c5d61122b25dc4d971cd8f236"}
+{"name": "pce-6-R", "sha256": "d00c811296fd90cd60338d082b45ed130ecb9d99b1986d72e57b9d390c284397"}
+{"name": "pce-7-A", "sha256": "69e6f271056bd73ac7c11487325e554887802504eb74c89ba157f65a207710f2"}
+{"passed": "moonbell-circuit Select stayed in game"}
+{"name": "moonbell-circuit-in-game", "sha256": "69e6f271056bd73ac7c11487325e554887802504eb74c89ba157f65a207710f2"}
+{"passed": "moonbell-circuit Menu returned to original tile"}
+{"passed": "prism-crossing launched"}
+{"passed": "prism-crossing Select stayed in game"}
+{"name": "prism-crossing-in-game", "sha256": "07e130fd9197e28632be35bbe07264f8ef0230bce42c035ec94c8fa184c12d8d"}
+{"passed": "prism-crossing Menu returned to original tile"}
+{"passed": "reef-runner launched"}
+{"passed": "reef-runner Select stayed in game"}
+{"name": "reef-runner-in-game", "sha256": "7dbdbd2d982e5245f917d59671045c4dc9a6621ec23c2a55408032eafb896520"}
+{"passed": "reef-runner Menu returned to original tile"}
+{"passed": "sunwire-sprint launched"}
+{"passed": "sunwire-sprint Select stayed in game"}
+{"name": "sunwire-sprint-in-game", "sha256": "bb252d9939861eaf57883fa9b52be29860360aefe2d7f529e6467d3f75d248df"}
+{"passed": "sunwire-sprint Menu returned to original tile"}
+{"name": "library-final", "sha256": "08cc0444ba05e07cc6a8ed70373a613883ec6bf9f5dcf6a6d6fc333d0f7911d8"}

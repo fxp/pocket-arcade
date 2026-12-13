@@ -1,0 +1,471 @@
+{
+  "checks": {
+    "DREAMCAST": [
+      "flycast, parallel_dc",
+      "No software frame on the offline frontend. Flycast on 1 or 16 MiB /dev/shm reproducibly receives SIGBUS; a 160 MiB tmpfs permits renderer negotiation. parallel_dc additionally needs libGL and friends."
+    ],
+    "MAME": [
+      "mame2003_plus",
+      "360/360, 288x224, varied pixels"
+    ],
+    "MSX": [
+      "fmsx",
+      "Original MSX/MSX2 system ROMs under system-dir",
+      "729/730, 272x228, varied pixels"
+    ],
+    "N64": [
+      "parallel_n64",
+      "parallel-n64-gfxplugin=angrylion, parallel-n64-rspplugin=parallel",
+      "238/240, 640x288, varied pixels"
+    ],
+    "NDS": [
+      "desmume2015 / melonds",
+      "240/240, 256x384, varied pixels"
+    ],
+    "OPENBOR": [
+      "openbor",
+      "360/360, 320x240, varied pixels"
+    ],
+    "PSP": [
+      "ppsspp",
+      "ppsspp_backend=none, ppsspp_software_rendering=enabled; private loader path ppsspp-libs/; PPSSPP/ assets under system-dir",
+      "900/900, 480x270, varied pixels"
+    ],
+    "SATURN": [
+      "mednafen_saturn",
+      "User BIOS mpr-17933.bin or sega_101.bin, depending on region",
+      "360/360, 330x224, varied pixels"
+    ],
+    "SEGA32X": [
+      "picodrive",
+      "240/240, 320x224, varied pixels"
+    ]
+  },
+  "cores": [
+    {
+      "archiveSha256": "ff4c3512439681f9fe1f012bb0aadd859382a2caecb91b25514797d56516f072",
+      "date": "2026-11-25",
+      "dependency": [
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "desmume2015",
+      "license": "GPLv2",
+      "name": "desmume2015_libretro.so",
+      "sha256": "63db425749230468374d07189be495d662819ce5e97b9807e52d386fe227eb2b",
+      "source": "https://github.com/libretro/desmume2015/commit/422b688009ccb9f2917c086a8fe79c8cecb030ae",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/desmume2015_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "6f271f1e1452df5adf319889be570739db00442c8e774768f9c0f6ceeb63b0cf",
+      "date": "2026-11-24",
+      "dependency": [
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "melonds",
+      "license": "GPLv3",
+      "name": "melonds_libretro.so",
+      "sha256": "1f3f9f959c3bc742e8cf3036f3a078d308d1988669d0cb19b6f4fe06863da68a",
+      "source": "https://github.com/libretro/melonDS/commit/4081e8358e66f1ea11879560be6b813dfeaab75a",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/melonds_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "0ef1d483ff84605111547daff32ace745d94c8d5ee1cdb62425a45a5d90754e7",
+      "date": "2026-11-25",
+      "dependency": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "picodrive",
+      "license": "MAME",
+      "name": "picodrive_libretro.so",
+      "sha256": "d0956ac7138ba4f8e5e849d4bd8c544f27108c17a03ea4944e56cc04a9c8028e",
+      "source": "https://github.com/libretro/picodrive/commit/1890c2932234c9d30f4cd3851d02228baae8f09e",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/picodrive_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "4d8be83e32c18935540efd4ecf37a8c44b0a0e12fcb21c7885e174178ec80625",
+      "date": "2026-11-25",
+      "dependency": [
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "parallel_n64",
+      "license": "GPLv2",
+      "name": "parallel_n64_libretro.so",
+      "sha256": "b1d23bac327c5e828e443b50e96267d2361c8843653162c1f1b03c87d7d6da7b",
+      "source": "https://github.com/libretro/parallel-n64/commit/8ee64ee06a56a81f9442eb2c23d06da28f2d4a6e",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/parallel_n64_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "6a4c9ad54ebc7d4a628e9f4f36707a046e90b61d560a10e82c178cb1fbe26fa5",
+      "date": "2026-11-25",
+      "dependency": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "mednafen_saturn",
+      "license": "GPLv2",
+      "name": "mednafen_saturn_libretro.so",
+      "sha256": "738069d6dda525f01cffbb2363522c71779e9aa94ef2f1031cb40ab1dfdc9087",
+      "source": "https://github.com/libretro/beetle-saturn-libretro",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_saturn_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "47c393ca9e256f7cac81074fa9ab8070c2bb3e42d070bd7306c4cc3665871ee6",
+      "date": "2026-11-25",
+      "dependency": [
+        "libgomp.so.1",
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "flycast",
+      "license": "GPLv2",
+      "name": "flycast_libretro.so",
+      "sha256": "105de6f54f950034f51c8487dcc635686b8929429def7947e88b183d2c698ec8",
+      "source": "https://github.com/flyinghead/flycast/commit/12a7f18b81c0c7dc2e52c29b6615c7fe0d496ee5",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/flycast_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "70628c6c342b0ce8ddcaecb2d8c63f7dad7c3097aa27c425e755066c5364fcb8",
+      "date": "2026-11-25",
+      "dependency": [
+        "libGL.so.1",
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "parallel_dc",
+      "license": "GPLv2",
+      "name": "parallel_dc_libretro.so",
+      "sha256": "aa46384dc92a1e152d65d257bb20100b63041408d40993ed4f2d305df06863ed",
+      "source": "https://github.com/libretro/parallel-dc",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/parallel_dc_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "195f91430d70fca0419c4740b4a6d7428b037ca355b65dcbefd238b55ff7645d",
+      "date": "2026-11-25",
+      "dependency": [
+        "libOpenGL.so.0",
+        "libGLX.so.0",
+        "libpng16.so.16",
+        "libz.so.1",
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "ppsspp",
+      "license": "GPLv2",
+      "name": "ppsspp_libretro.so",
+      "sha256": "c6ee83219df76e988e5fc238af7e2d74ba340107a16a453f6c1239b90682113d",
+      "source": "https://github.com/hrydgard/ppsspp/commit/ee4594feff26e6a5c0bc2accfed19e9c5c117083",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/ppsspp_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "cf672343913c292455b7604607426542f37a72aead1b42b5d4cc2f2203c1f967",
+      "date": "2026-11-25",
+      "dependency": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "mame2003_plus",
+      "license": "MAME Noncommercial",
+      "name": "mame2003_plus_libretro.so",
+      "sha256": "285b3b193f8d59c17e6415359d5b0f3b0523519f2e93f75e82eeff7ebe2141b7",
+      "source": "https://github.com/libretro/mame2003-plus-libretro",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mame2003_plus_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "a0e1406dc13313190cb89540e80de9ee4c9749b1a46d3c9ea20efd287813f01d",
+      "date": "2026-11-25",
+      "dependency": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "fmsx",
+      "license": "Non-commercial",
+      "name": "fmsx_libretro.so",
+      "sha256": "c230e3bbd6281b77e17be186389ba13bc56438cd5d03ca2a76fea4c3871a8b06",
+      "source": "https://github.com/libretro/fmsx-libretro",
+      "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/fmsx_libretro.so.zip"
+    },
+    {
+      "archiveSha256": "ae8db39d9b776adee67f3a92376dd4118d243118faa3011e5ef214814433e938",
+      "date": "2026-11-10",
+      "dependency": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "id": "openbor",
+      "license": "BSD",
+      "name": "openbor_libretro.so",
+      "sha256": "e604df9291c3bbf4b9c47ec2306eb3d9eb971aa6c25a5ff88cee5bc89aebfea4",
+      "source": "https://github.com/zanac/openbor-6391-libretro/commit/0492c549ddeedfa35c61d415af739220bb580b11",
+      "url": "https://github.com/zanac/openbor-6391-libretro/releases/download/2026.11.10-0492c54/openbor_libretro-linux-aarch64.zip"
+    }
+  ],
+  "libraries": {
+    "libGL.so.1": {
+      "debSha256": "7943f99962aa3316515760bf44e66f0c15a3c813ad750b784b43e319fa2e6003",
+      "package": "libgl1",
+      "sha256": "9dfd95cbf8b066680e367384c86455dec857836b155b83a4fcafbf41667c21d4",
+      "url": "https://deb.debian.org/debian/pool/main/libg/libglvnd/libgl1_1.7.0-1+b2_arm64.deb",
+      "version": "1.7.0-1+b2"
+    },
+    "libGLX.so.0": {
+      "debSha256": "0245aafaac5e68ca9511f23c5bebf010327e63c65790c03dbb80bf14d485956d",
+      "package": "libglx0",
+      "sha256": "60e1341ba6d6c894fc69d0a511da703c2c2d8754aaac885cf67ada97f5de8154",
+      "url": "https://deb.debian.org/debian/pool/main/libg/libglvnd/libglx0_1.7.0-1+b2_arm64.deb",
+      "version": "1.7.0-1+b2"
+    },
+    "libGLdispatch.so.0": {
+      "debSha256": "29ec7b8cf1c9a47055de643eb0a1921854e762b4789a7f3bc3b0dea498fd4da9",
+      "package": "libglvnd0",
+      "sha256": "4edb1144c2ef58c8402c3c93a07e19c45ddd62046f16da0761cf06c236e8ee5e",
+      "url": "https://deb.debian.org/debian/pool/main/libg/libglvnd/libglvnd0_1.7.0-1+b2_arm64.deb",
+      "version": "1.7.0-1+b2"
+    },
+    "libOpenGL.so.0": {
+      "debSha256": "1880bc8e29a9dfd2823fc0b88f514eb65699d961ec967d2ed2ba692c241fa09a",
+      "package": "libopengl0",
+      "sha256": "3a97c7377af7d2d5370f47d6ac73e3d783965e630223750dfe19ed35d0c4f49d",
+      "url": "https://deb.debian.org/debian/pool/main/libg/libglvnd/libopengl0_1.7.0-1+b2_arm64.deb",
+      "version": "1.7.0-1+b2"
+    },
+    "libX11.so.6": {
+      "debSha256": "646f2d3f2165c8eebceb7f4aaca31e97a818bb11a045964833a9f764b738bac2",
+      "package": "libx11-6",
+      "sha256": "94938979e2e2030f3471823a186eec66f994b128125ea2f4b4c18b502444b0a0",
+      "url": "https://deb.debian.org/debian/pool/main/libx/libx11/libx11-6_1.8.12-1_arm64.deb",
+      "version": "2:1.8.12-1"
+    },
+    "libXau.so.6": {
+      "debSha256": "ac1061728670f4626adaa1288953a0e6fb801c9cae72ee1c3231e63e2609d23a",
+      "package": "libxau6",
+      "sha256": "66ba1611449064d4beb81d33d9200eed4cfad41771dbbf38895774690c29bb26",
+      "url": "https://deb.debian.org/debian/pool/main/libx/libxau/libxau6_1.0.11-1_arm64.deb",
+      "version": "1:1.0.11-1"
+    },
+    "libXdmcp.so.6": {
+      "debSha256": "e10bbb0802181992ecf091e9425171850eee16068729c109214ba4924f81fb52",
+      "package": "libxdmcp6",
+      "sha256": "d2374e9168c2d221a527088b18781cd11da9735b8053b8231359f4fe11428298",
+      "url": "https://deb.debian.org/debian/pool/main/libx/libxdmcp/libxdmcp6_1.1.5-1_arm64.deb",
+      "version": "1:1.1.5-1"
+    },
+    "libpng16.so.16": {
+      "debSha256": "57177299a638e30032a7191cc32a1b25fe4de7565164d770685d6d7f56771317",
+      "package": "libpng16-16t64",
+      "sha256": "41715da71b74e9dc84731aa71d28919d6d6314943c7fe84a94ebf1bc110d10b5",
+      "url": "https://deb.debian.org/debian/pool/main/libp/libpng1.6/libpng16-16t64_1.6.48-1+deb13u6_arm64.deb",
+      "version": "1.6.48-1+deb13u6"
+    },
+    "libxcb.so.1": {
+      "debSha256": "d0178198e80ed4cacdececabe2c112ec88c7a9258cc11a55b8e267ab14a90d82",
+      "package": "libxcb1",
+      "sha256": "e8ede627b1ff9101854931904ee57a7c19ed2a359fa7bc2fb9522cf923950210",
+      "url": "https://deb.debian.org/debian/pool/main/libx/libxcb/libxcb1_1.17.0-2+b1_arm64.deb",
+      "version": "1.17.0-2+b1"
+    }
+  },
+  "pspAssets": {
+    "archiveSha256": "8ccf62efaa863171e13ebf72c652f0c74a94cffa45c0b743a43a8aeefad47348",
+    "files": {
+      "Inconsolata-Regular.ttf": "e0267abf9d734e2b9f766f8cb7a496b552c57cdfeacfa0efdc5bfd21940ae145",
+      "Roboto_Condensed-Bold.ttf": "da69d6f3193e279c892451c17f7e4926aecd4aeaf7300171ddb44c70551260ca",
+      "Roboto_Condensed-Italic.ttf": "9fe1c2390bbce960ebba517eec37659fdd1c7a59dd256da6274b5b4d88509575",
+      "Roboto_Condensed-Light.ttf": "3f1a3f85852fafc3a198904f6efc1fce5ae1013775ac40da35bd52ec82d38e41",
+      "Roboto_Condensed-Regular.ttf": "d8e6f7c5a1356d41dd82b0c00219febd21c791cc5cd1ecf8a0323cbeafe6496c",
+      "Roboto_SemiCondensed-Bold.ttf": "9546beff853a4463ca5580b94c08417c4ad93b764178fa693a57dd9724c62cc4",
+      "Roboto_SemiCondensed-Italic.ttf": "a0be8c6896ca6a3cc80826ef4f1bb6bf1b76f70ac96e175ba14380e91b1d484d",
+      "Roboto_SemiCondensed-Light.ttf": "e66b579b05c6369013e6f1709403517d41b0c54126d1d7bbd000ad64b11602cd",
+      "Roboto_SemiCondensed-Regular.ttf": "59a71a1b097ac011567ab34d8ae5e19c5ddd69eeadfdbf29c0a575ceb2cf70f3",
+      "adhoc-servers.json": "2583650162608beb465a64ed81c6b92db363f0cf21daeb4988f67974384d5c8f",
+      "asciifont_atlas.meta": "92ab3d61d17e6fa2111a80bd75d89cc241f2a85461d0f3e58198f84adcf35c9c",
+      "asciifont_atlas.zim": "1020b3cc03eced719dceec715b547f849b5594c4b7085143eab50ed3e3d87afc",
+      "cheats.json": "1a00056219c0a89778e94d7343a563279881b14feca4b2f9c49311d5ccff1ab4",
+      "compat.ini": "a1c6bddeb3731334340b00c92fc4dcf86eae4bf691115744a0b58fbb6b90997d",
+      "compatvr.ini": "05d7419ae1df9094614b62209545983bdf43bb650c148c070a246f66c36e82d0",
+      "flash0/font/jpn0.pgf": "d363cec75fecfafd1511e370e48c748c30199c694b83a4026be34d799b192917",
+      "flash0/font/kr0.pgf": "6b0b3a8be9e709d6af02223d077675e1530f9879f42656377a9d8d42e2614333",
+      "flash0/font/ltn0.pgf": "1184f16bc89bad1fea49093806784470281af54f279b57ef0378ce33e6603870",
+      "flash0/font/ltn1.pgf": "0cb72bdce33780b78596001fdc6842c244aac06e813fddf28e3437e4db45dd5b",
+      "flash0/font/ltn10.pgf": "ff8fcdebca739eaa81c07caabd78b3e3eafb89cac0e68caf7aaf7a2b25514e85",
+      "flash0/font/ltn11.pgf": "ebb94efd7d18143d6c6d54ae7aa5cc801d8c56dc7ca613c779cc60dc8b640a16",
+      "flash0/font/ltn12.pgf": "c71f3dee57b8a105a88791dd041a008adb918b14a3892a1b18ed6a63f721201a",
+      "flash0/font/ltn13.pgf": "25b0efa79cf1b6656b35356483ad2b1191626550d59b5943ed681e82b945bd73",
+      "flash0/font/ltn14.pgf": "bc2c9389ac33f120b4be4fd3efc467de12fd886ec147969a4309ea270ccc1da3",
+      "flash0/font/ltn15.pgf": "4ab43137ebed97d8bbec829b32d4b343f9895e0b14ec1c884c1b44dfa35d5204",
+      "flash0/font/ltn2.pgf": "ecfdfc8c7f1ee367dda81ff3177af626b5bf64014315ce0c389903c40964b4bf",
+      "flash0/font/ltn3.pgf": "82bf8f0b60fd7e513560b29c52f6c721ade05910a144704c17f78aba298d9b08",
+      "flash0/font/ltn4.pgf": "250babd8a242d7eaaa84284c78d5e2273b29e61d0d8c01b65414e3248d7c1164",
+      "flash0/font/ltn5.pgf": "e30b45662d37516c590ca070c831b44a6883587e223abd28082cb017623474f7",
+      "flash0/font/ltn6.pgf": "a0fb14123ceb1ef81cb230cbf0688de594d0725de234a2ad710cd9b89391c7e9",
+      "flash0/font/ltn7.pgf": "9a4d35eeeee93fe8b5434e8dff79dabf7bbd914ad0d6461fb60d36eb178bf2c8",
+      "flash0/font/ltn8.pgf": "c8620bdd244585bbf993a82903168f6ec8464d4cbcad238d4e0ca5623c1ba3c1",
+      "flash0/font/ltn9.pgf": "e250f2782e0c72707ce16f73331e2604daa84c488c8b9c959e2296867c1710bf",
+      "font_atlas.meta": "26a173366b420596279d69894384387e4867e66be73cedd1ee5cda5ec96a31fa",
+      "font_atlas.zim": "5929677cbfb28fd9040f6c16cf479d5ac54b205f5df180d100d3b1a210df0353",
+      "gamecontrollerdb.txt": "4822747b1c7d4d13e38e6e2c0c1f55c3e14f84e246228b1935a72002b1eadd46",
+      "infra-dns.json": "ede65ffe82aeb3cd3ab42aabf84b576fbd23700797f9ed76001c4ee5ead0f79d",
+      "knownfuncs.ini": "62d8206027f13869fbd51b5ae2a73829dc38a787cc01252c03cd4f3767b96bbc",
+      "lang/README.md": "5bce8cf4a2bd04da57dddfc2eacd27c9e01173baad2c1f3ed0d3a3859e4843d7",
+      "lang/ar_AE.ini": "361d217c5180ada9a68a39e774da890f352ed41eb5ec05ed82244fa4088f0cbc",
+      "lang/az_AZ.ini": "8e588dd65961d74b5241d2043194877c92f8dbc853634a15b7897c696c321add",
+      "lang/be_BY.ini": "a2db70879603bb0bf6a6dd14600ab00ff4e3f070728653590067ffd8405c4065",
+      "lang/bg_BG.ini": "a244ee0102439caa42df76b3deaaf02f69af7bc571a57c616807bfda55d0be6e",
+      "lang/ca_ES.ini": "80f7aa83d8f1fc1f12adc0a0935b56cdc6c2d5cfff4f0686231c45a933adb1a2",
+      "lang/cz_CZ.ini": "1e98998522539d90125ee2114aa82764a3080acc9dd8862f501539d236e3cc37",
+      "lang/da_DK.ini": "1cf646c0b661c7346bf7e38a048e60043dfde9f5c943cb4e3866529a6a3f8fe9",
+      "lang/de_DE.ini": "72483fd549fa769fabf2faddace3e8ebfd541aaee73a23e90af8edccb9d1b1c2",
+      "lang/dr_ID.ini": "7d131a9c7e59c1a3dececc1442595cbf4ab504f4b8d8b26df4d209c463eb43bb",
+      "lang/en_US.ini": "e4eea5e0bd005e87755b65892aa04760a74055bf39f5f16fbbefa587a1e8dfc1",
+      "lang/es_ES.ini": "ca4ce06db657e3646b94385e855951a61e3aac9d9e764fea82632dc384047a18",
+      "lang/es_LA.ini": "514e110281f5760e238ad5c9a5017f0a7392e31e81b1ca9133ac0f5e0ee46480",
+      "lang/fa_IR.ini": "077461731971e11130582ffe5b5d90700a17ab6c550e88824404ba794cf655f7",
+      "lang/fi_FI.ini": "51f49bd5c504d419cf5a366f762397fd5d8029b692406ccaccda972600144366",
+      "lang/fr_FR.ini": "bfb6249df31721f29359389e25ee5ffeaf3f9ccaa3779f14a50679e288b0ebfd",
+      "lang/gl_ES.ini": "827c4e074b4355c8159c5a5a42917517c35ac968da4f23b1e957a911def0bb7a",
+      "lang/gr_EL.ini": "22ba2dc6d4ac2e250092f01ffa79a41e536524baeea011765e497ca0271aeeb1",
+      "lang/he_IL.ini": "36150634064b78fc784f2001893d3964c0c7cdfae9d3e0bfef4d062803034f5b",
+      "lang/hr_HR.ini": "eaa0eac822f8cb9e8e8505cd556e0dc4d62a8b89c2640c0eab159e023d8277ba",
+      "lang/hu_HU.ini": "b7af70cf082e47c239f639a896f343cc21e464964987ab45c61a3e6f2244a249",
+      "lang/id_ID.ini": "01c635e4a66aa9cfed7902e3d1a601d8f2fdf0ecdf3668d336dcfa08dc1c91ec",
+      "lang/it_IT.ini": "24dc1a2f47a0833ede903769973a8d71820475c2f38f2902563440981965a541",
+      "lang/ja_JP.ini": "d9dce7f46e128e071cb7292546f7e796ff800330eb8bb2c2efba197f054f1046",
+      "lang/jv_ID.ini": "c0e9a0a8174c7f207a8c7d391b5be8389ca08569f0be1a0ad2d64a0c83af0fc2",
+      "lang/km_KH.ini": "05faddec8a8659bc4af93702fbd04e8dc22b29ed8f697243b580a2874e4fcdc9",
+      "lang/ko_KR.ini": "9eacec52f997fcf1ea51b96baf79a6317eeed6744c4cd5c5790a3c0df19f64f6",
+      "lang/ku_SO.ini": "74725c51bd26621ca5e664e600010e518753719eae5273c54736fb10ee1cc78c",
+      "lang/lo_LA.ini": "1b383082a4bb44c833aa239ebd055b9e50c3aac5c272e96a59160d566f251fe8",
+      "lang/lt-LT.ini": "0e0303e536efc96af88913ead8e2c8d92e16157b057de75a7dbec94e4eed0777",
+      "lang/ms_MY.ini": "9c4b447ee8e3869576bf37ae472c1da4692f73a54face403d98951995dbcbbcb",
+      "lang/nl_NL.ini": "ded81b5221d9a854628a6e83536549ce4ba91ad0405dd4ef855f5f18a8703beb",
+      "lang/nn_NO.ini": "8c10fa926dccc22e849580da62b6afae16822d1cc85c39a92e36ab4b1eeea096",
+      "lang/no_NO.ini": "e8d193d7bd1e5648dacca50da927a3a50d4eb504299fd246daf657bbb723a741",
+      "lang/pl_PL.ini": "e4b4f0f88f8654a9979ca3cb55dca0f20da46bb52b72c97ba0333ff3b23b2c16",
+      "lang/pt_BR.ini": "01bee7da38e945f13cb3f49f84b03f8391687fd7c594d857e574368ce62e1baa",
+      "lang/pt_PT.ini": "28aa803b4a012405c28fcf9e3bd0d2a39076fb940e744bff2df6c3ce09aa4b4a",
+      "lang/ro_RO.ini": "ee0fdd1321ddaa2beceada11acb65eb0094e8682193bc546da3e23bc875699df",
+      "lang/ru_RU.ini": "77009ef89f154c696e7d6bd2ae1028b89864834cd84900ba377a68a3a8a9074a",
+      "lang/sv_SE.ini": "c7ad8d8fd7867ce33f6daace6ce5d32e6fa21e79d227b3b9c8b2d73c8ea547a0",
+      "lang/tg_PH.ini": "69bf133390d81486bd9063778e8857455726e031b108176000a6f7fecea5fafb",
+      "lang/th_TH.ini": "3febc061f1d2f2aaac7918e957421df46bf1f851e553e04206613569433bdbd6",
+      "lang/tr_TR.ini": "680031572520961a178ad3fa305da7a86067dc12b528d961cc15d920c8faa738",
+      "lang/uk_UA.ini": "d14bbb9aa49c0aa0027d4b8ffe00b9a6ee3b203525d69c9c5c4f5ff3fe03db58",
+      "lang/vi_VN.ini": "7d4e1fd06b611a8056d8fe89d3a7b5665810a14875c71f09d24564fce397d8dc",
+      "lang/zh_CN.ini": "0c11a9ce16ad8aeb0d73bc9553140f168ea62b53d156fb56b7a9dfeb374f7929",
+      "lang/zh_TW.ini": "e1360d88c285e78b4f0ba0f537f8943412b8ba1af0cd16aa3cdb1cb2f5a150d4",
+      "langregion.ini": "fb7189ff698bdd525885325ceb968b752134ee1d888c9c044b8d341526ed7d90",
+      "mime/ppsspp.xml": "b8d3afe7be6e071229f99e4e063684c4fd1947285ff94316935a5b1b9e73f6db",
+      "ppge_atlas.meta": "2eadb18c05d8f492b46c23bcbad4f4811c98cf717145536ccfe136787845f2ed",
+      "ppge_atlas.zim": "3ab7fcf6956d0281ada94d501fc6d1cfa8fc034f139e25fed6c829f723d92a95",
+      "redump.csv": "a4c6f0cffaf3876843a01419101ce5781f9d1f26d0e71890d2f0ca5f1a5c3a64",
+      "sfx_achievement_unlocked.wav": "c95f53b1279684c8db5f2b518a63675db3713b3c097c65fd2ff280baf29ffd34",
+      "sfx_back.wav": "af409006953beafbfa424c451e4b4869670e2d847b3d4611832bc823c9de77d0",
+      "sfx_confirm.wav": "4b92ae9d3f422c432920806e5638af27b2cbe4b7fe2117e99a105fd49e9f18ac",
+      "sfx_leaderbord_submitted.wav": "61e780e220798f49d15e6d9eb85634a6e21f05765ed2a7aec682e196f4edda7d",
+      "sfx_select.wav": "f1b7ddd1434933946cb6aa34cb0a92a7d8a7e41a5a22fd0157735e9fc6ea9bd3",
+      "sfx_toggle_off.wav": "f9d4a1fba4ece26d512f8f27c5da0daf537d4459cd3911eb21a164a7104b72bc",
+      "sfx_toggle_on.wav": "742b87fed9aa9ab572bd7b3b4e036229295edfeb3f0e4e4ffda2faa180aafb50",
+      "shaders/4xhqglsl.fsh": "3e656f9b30a1d2a4bfe4dda6696d79cd28d4fd499d1d80c704e30b959e3c6001",
+      "shaders/4xhqglsl.vsh": "c195f001259bcdf9b2be7260c91ae59ae171cc825cb494af8472fae2193d6916",
+      "shaders/5xBR-lv2.fsh": "1ccbec50ae113f2ea8088e5535cfc99044e0f5ceb38800e8fcfcf4a8c92522d2",
+      "shaders/5xBR.fsh": "44374186c32bebec095ebf014894401969bdf75b67d45b2a3a5a40ae803953f5",
+      "shaders/5xBR.vsh": "2c8161eda12a9d7a28b3bdb9c4375e4eb83d0fcbc11e70276391942339568eee",
+      "shaders/GaussianDownscale.fsh": "eb36c1b654376381922d1a486e5a1a998155e357e96f5c7ff6c94c2d98214a55",
+      "shaders/aacolor.fsh": "6d4b8e3478a0397181f4476c3e294af11b88b100c25883a2a5453d357d67f146",
+      "shaders/aacolor.vsh": "a3ea2687befd37aadf269d0934fab5c54034a065b88f18d5861281d5fea31264",
+      "shaders/bloom.fsh": "09a3685bac8c85ae7a6d125eadefe5d84d2809c380a47f3d6df4577e565f4bec",
+      "shaders/bloomnoblur.fsh": "c709c37901654dd59c30a624e06bb04f67b6c62417b455425faa404874ebfb6c",
+      "shaders/cartoon.fsh": "c61aedf38403939dbd8eb5df239928fbcdd8522573aa6707098f52bcd0f0b5fe",
+      "shaders/cartoon.vsh": "f1cc9d0d6c269fc257c53880b093a9de70b2f8f88580039bfa50b1372bf6846d",
+      "shaders/colorcorrection.fsh": "e39e2a2dffa0141237351a6be41cd1db645e7f72764f3ceff410adf7ae977283",
+      "shaders/crt.fsh": "dcf1f35df91366b78cd708dacf8140f9b305da8ac69c0461690a623de03e1d24",
+      "shaders/defaultshaders.ini": "687b26977775cc34e685bbbadf166527417663568f4cce33854f89a6e8b84946",
+      "shaders/fakereflections.fsh": "e02090c0455cb0fbd720ca78f246d82152f04ccc80bd9f62c54912f61f253857",
+      "shaders/fsr_easu.fsh": "c0ce5e6d85841569d4ddfec8866d300a7968e1d4d02899ab825fbb98460aedcf",
+      "shaders/fsr_rcas.fsh": "f61e788f8a9a07d7d812f612c857d5956012c6c6d809010cde417d3a4b5c1be4",
+      "shaders/fxaa.fsh": "b0d5bd19ac6658dfa21eeb3a4f2b7a91e19ea09de3499c360a67fdb53487d19d",
+      "shaders/fxaa.vsh": "05d6207a1b459d131e7cdbce5d8d6aeb35fbac4a60f02d8b072bdb600174c84b",
+      "shaders/natural.fsh": "31e11f048a9421a3566dc59254d9f24cedca1ca7b7cb7f796c8da6a6d665411b",
+      "shaders/natural.vsh": "33752c2162f4f5042d251a4732fa5781d6dbcb0964a419509c471103ab43a96a",
+      "shaders/naturalA.fsh": "dc28e8ea863823bf5d2de3dc81babc99856983507b67d5bc9051df7d1969f1b1",
+      "shaders/naturalA.vsh": "c8049698fa9a637ad9d17857321cff5ae5828ba02249760ee7f7eb7ea99bf1ec",
+      "shaders/persistence.fsh": "2bdd958789e33dd9e973227e62f1b36f3bc77b048c34e82aef39b2bfceb5b11f",
+      "shaders/psp_color.fsh": "2e6cda41b9ad36ee0c33b92155e7069cf9c295770dec8e31675f92ac8425e14f",
+      "shaders/scanlines.fsh": "130ea313492c185fd30baf42bbd45de0815697f9dd5b4e61d263efd6c7bc8995",
+      "shaders/sharpen.fsh": "33e2b9a4797cd722c5963eafb2668a1111b4b54e62c1025c7c36cc46e0b0586c",
+      "shaders/smiley.py": "257fb64c32470b0f469792b61cf07a09409912a7b69bf92969702046bf83557a",
+      "shaders/smiley_16x16_rgba.bin": "898a2064aeac496e82c18d9fa86547a69a069152154a6134ad12680623f0a0df",
+      "shaders/stereo_red_blue.fsh": "5ab5bed9dce6d17a0fd840be30c7bc1e34485f6b49555b650e926404173b68c5",
+      "shaders/stereo_sbs.fsh": "acb4f6149070bcb83953947680ac96519bd3f37219b3e39705d40fab049b3f62",
+      "shaders/tex_2xbrz.csh": "43824c306a4b1cb8d7a6d430f5dfa15be3bfe7e9caff350bd5913b34d0914ea4",
+      "shaders/tex_4xbrz.csh": "d9797ae8f4a7335730132fd79406c731da340ad79e7db6cda0391a9e831c2a06",
+      "shaders/tex_mmpx.csh": "d33aac25d15770944a5823e24aabb32730d91c6e0ac3948e9b5eca8488c12b8d",
+      "shaders/tex_mmpx_adv.csh": "df9f29c81c7adc394066c10c63233f802cbcc20a99d48e87630b939571480fba",
+      "shaders/tex_nnedi3_2x_single.csh": "973757144eba78ca33fb69578bec7a7af095d5d577a2696e79e09ef4c116c746",
+      "shaders/tex_nnedi3_4x_single.csh": "5826e0b29bb20a0709efcfb610d0c941515918a4c830917a12d906c85c92998f",
+      "shaders/tex_nnedi3_mp_cshift_2x.csh": "e37c7265db6a83a807f52cc4e740849b59914e6bc038b9a8b099146e2061c7ef",
+      "shaders/tex_nnedi3_mp_cshift_4x.csh": "8207fd6d6c829a2f36f310176dc99e6dc408f393d7ca8f3dbcca3c75431c49de",
+      "shaders/tex_nnedi3_mp_nns16_pass1_buffer.csh": "98ae5760de6202a243ffeb78e4cfa859520d88a02d3bdcf08182b114a5f764bc",
+      "shaders/tex_nnedi3_mp_nns16_pass1_image.csh": "0d438029f5c3a6d81f5ace5f7caf68b2e9ce3b7dae0aa2031e312234dab0550f",
+      "shaders/tex_nnedi3_mp_nns16_pass2.csh": "ff5ba9d83517557382dc235cbf6750ee4d7b67c46f620db0971c46d98c8388db",
+      "shaders/tex_smiley_2x.csh": "c19a904fed26e76a0ea70372aad240075f408e4be0137d3594cfceeaaab40d54",
+      "shaders/tex_spline36_2x.csh": "7c473fc5e693693368f90640529cec71e9e4f14755dcd4b449f3b6b13534555d",
+      "shaders/tex_spline36_4x.csh": "c2b68d0e6fc698ad30612bb861535b85ac62f5064dfc794b065f476ac33277a6",
+      "shaders/upscale_bicubic.fsh": "c0d71546f9607b9bb560ef098b8221122f3ce2292c70377eb45278cb43cb2852",
+      "shaders/upscale_bicubic.vsh": "1f6954bd0113f37759d7e411b916147a0393795002c335c2db524ea87533f19c",
+      "shaders/upscale_sharp_bilinear.fsh": "a0457f1f964ba9765301642114d94d0d682cd53e2538e887f33aed965885e580",
+      "shaders/upscale_sharp_bilinear.vsh": "d2296209f94a4abd60c7c865ea7b4d2991b16eb0d075c1488e8c2a3ebc6ad6aa",
+      "shaders/upscale_spline36.fsh": "43295e897c1d608cfe6128906a85ed04b071943fe08753e652b13eb63a437767",
+      "shaders/upscale_spline36.vsh": "8a37557a9b87a4c6d2fb1ad3006cc20b59dfe16b50c183344c47f9e650156626",
+      "shaders/videoAA.fsh": "b755314dc8e2a453550bf7c2e45b8eabd0810925a7550b3d1ce318c051606ffc",
+      "shaders/vignette.fsh": "332c37880e715b5538553c11d88f32a818bdf74bdf4d6e35141913c2062b7efd",
+      "themes/1995.ini": "30bc4965b997f915f8112be3d94420a5b6f4fd4118f4c4caff4380ddf7c683a8",
+      "themes/alpine.ini": "601ebaab67277778cdfb08c476b403a50b4921448e79575ea497e3e8e70bf6bd",
+      "themes/defaultthemes.ini": "2ac2f1c16cea22e3335e241dadc0565c5ff3e872baa86533c601875dc63163eb",
+      "themes/slateforest.ini": "68297da8469ee4ff992ea786078e274f39927ccf2f45ce32dbb6db8b1e2de38c",
+      "themes/strawberry.ini": "5b443e322154996c51aac5149001467dc050e74dffa0c98e289d371d00da8187",
+      "themes/vinewood.ini": "e542850be7f67380a2b5111636381a1cffb55431ca557d50516250b77f8b182a",
+      "ui_images/bg.png": "cb5de20853266b1e469cec09f80e04642decbc8e756eb3dceec686f50d9e3fac",
+      "ui_images/buttons.svg": "98f8ab08e299ac0f7d64a213f50b1f3dfe79078e810950faf1e2c4b2bff96c41",
+      "ui_images/drop_shadow.png": "118475adc99d892656b59de796b710be8e255370ec93a99d3a01282078cb4b3e",
+      "ui_images/icon.png": "a7c8fd7f99c116dc954ab4b6d3d35a1b9a587c8e69f78c868c49f64af74ca0e9",
+      "ui_images/icon_gold.png": "d1f29ddea1ce92ee277a62f338d5e0b059ae0889d839bbb79c2d1449b87e8ba2",
+      "ui_images/images.svg": "fb0fdb761e6eab63dda5739d8374a5ce41cb43a07e80692873b6975361e7f3cb",
+      "ui_images/psp_display.png": "2f00a4add375d19e0905cc79587d585972255b66eb3ffd66829c9007372fbf91",
+      "ui_images/retroachievements_logo.png": "fbc76d97c2db7f6627530f362b356eb7e49079b4b2f8c6fe0db2f0b0750e98d7",
+      "ui_images/stick.png": "cfd24d9ec1f13d72215cb0a1c7ed6ca0e76b687bf12981665eb99a3c4a020585",
+      "ui_images/stick_line.png": "be931a9e6c4fd2eabb096c035e324953eb12c04617fb62f8e69cbd30d361210e",
+      "ui_images/svg_sources.txt": "61aa9f2c5fe63a7467caca29f80f2d2765883fcdeb675173e03319b8688b5856",
+      "ui_images/xmb_icon.png": "d0ec15e6ece4d59a3858a4a277e248007c5d8ee36fc462dd064ba7c1c1d8f0fa",
+      "upload/index.html": "e4cf1953e7c5972de12a319e49db8897de4f433d2bd9995fda4aadef22438ca1"
+    },
+    "source": "https://github.com/hrydgard/ppsspp/commit/ee4594feff26e6a5c0bc2accfed19e9c5c117083",
+    "url": "https://codeload.github.com/hrydgard/ppsspp/tar.gz/ee4594fe"
+  },
+  "publisherIndex": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/.index-extended",
+  "target": "Linux AArch64; Pocket Arcade 0.5.0"
+}
